@@ -5,6 +5,7 @@ import net.javaguides.ems.entity.Employee;
 
 public class EmployeeMapper {
     public static EmployeeDto mapToEmployeeDto(Employee employee){
+//        maps employee jpa to employee dto
         return new EmployeeDto(
                 employee.getId(),
                 employee.getFirstname(),
