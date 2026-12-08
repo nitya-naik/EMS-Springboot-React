@@ -35,4 +35,12 @@ public class EmployeeController{
         List<EmployeeDto> employees = employeeService.getAllEmployees();
         return ResponseEntity.ok(employees);
     }
+
+    //Build Update Employee RESR API
+    @PutMapping("{id}")
+    public ResponseEntity<EmployeeDto> updatedEmployee(@PathVariable("id") Long employeeId,
+                                                       @RequestBody EmployeeDto updatedEmployee){
+        EmployeeDto employeeDto = employeeService.updateEmployee(employeeId, updatedEmployee);
+        return ResponseEntity.ok(employeeDto);
+    }
 }
